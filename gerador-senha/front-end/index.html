@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerador de Senhas Profissional</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- LOGIN -->
+    <div class="login-container" id="loginContainer">
+        <h1>Sua chave de acesso:</h1>
+        <p>Se quiser uma, chama no linkedin: Marcus Souza</p>
+        <input type="text" id="loginUsername" placeholder="Usuário">
+        <input type="password" id="loginPassword" placeholder="Senha">
+        <button onclick="login()">Entrar</button>
+        <p id="loginError" class="error"></p>
+    </div>
+
+    <!-- GERADOR DE SENHAS -->
+    <div class="main-container" id="mainContainer" style="display: none;">
+        <h1>Gerador de Senhas</h1>
+        <p>Escolha o tamanho da senha:</p>
+        <div class="options">
+            <button onclick="setLength(6)">6 caracteres</button>
+            <button onclick="setLength(8)" class="active">8 caracteres</button>
+            <button onclick="setLength(10)">10 caracteres</button>
+            <button onclick="setLength(12)">12 caracteres</button>
+        </div>
+        <button class="generate-btn" onclick="generatePassword()">Gerar Senha</button>
+        <div class="password-display" id="passwordDisplay"></div>
+        <button class="copy-btn" onclick="copyPassword()">Copiar Senha</button>
+    </div>
+
+</div>
+
+<script src="int.js"></script>
+</body>
+</html>
